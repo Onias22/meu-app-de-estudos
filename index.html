@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INSS Pro v2.0 - Seus Estudos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-layout">
+        <aside class="sidebar">
+            <header class="sidebar-header">
+                <h2>INSS Pro 🚀</h2>
+            </header>
+            <nav class="main-nav">
+                <button class="nav-button active" data-screen="initial-screen">🏠 Início</button>
+                <button class="nav-button" data-screen="dashboard-screen">📊 Desempenho</button>
+                <button class="nav-button" data-screen="summary-screen">📝 Resumos</button>
+                <button class="nav-button" data-screen="flashcard-screen-start">🃏 Flashcards</button>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            
+            <section id="initial-screen" class="screen active"></section>
+
+            <section id="question-screen" class="screen"></section>
+
+            <section id="results-screen" class="screen"></section>
+
+            <section id="dashboard-screen" class="screen"></section>
+
+            <section id="summary-screen" class="screen"></section>
+            
+            <section id="flashcard-screen-start" class="screen"></section>
+
+            <section id="flashcard-screen-main" class="screen"></section>
+            
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
